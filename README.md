@@ -26,3 +26,40 @@ Open your terminal in the project folder.
 Run the main script:
 
 python main.py
+
+
+Outputs:
+
+Terminal: Execution times and computed sums for each technique.
+
+results.csv: Stores execution times in a structured format.
+
+results_graph.png: A bar graph showing the performance of each optimization.
+
+Optimization Techniques Explained
+
+Loop Unrolling
+Reduces loop overhead by processing multiple elements per iteration.
+
+Loop Fusion/Fission
+Combines or splits loops to improve cache usage and reduce redundant iterations.
+
+Invariant Code Motion
+Moves computations that don’t change outside the loop to save repeated operations.
+
+Key Benefits
+
+Demonstrates measurable performance improvements using optimization techniques.
+
+Visualizes the impact of optimizations via graphs.
+
+Easy to run on any system with Python, no compilation needed.
+
+
+Loop_Optimization_Python/
+├── main.py # Main script to run all optimizations and measure performance
+├── optimized.py # Implementation of optimized techniques
+├── results.csv # Generated CSV with execution times
+├── results_graph.png # Generated bar graph visualizing performance
+└── README.md # Project documentation
+
