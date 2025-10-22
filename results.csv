@@ -1,0 +1,5 @@
+Technique,Execution_Time(s)
+Unoptimized,0.001325368881225586
+Loop Unrolled,0.031012535095214844
+Fusion/Fission,0.023877382278442383
+Code Motion,0.012460708618164062
